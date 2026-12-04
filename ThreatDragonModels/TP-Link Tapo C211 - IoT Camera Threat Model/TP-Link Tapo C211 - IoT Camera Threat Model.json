@@ -21,11 +21,11 @@
         "cells": [
           {
             "position": {
-              "x": 500,
-              "y": 25
+              "x": 350,
+              "y": 24.999999999999204
             },
             "size": {
-              "width": 560,
+              "width": 810,
               "height": 310
             },
             "attrs": {
@@ -59,12 +59,12 @@
           },
           {
             "position": {
-              "x": 500,
-              "y": 402.9999999999998
+              "x": 350,
+              "y": 422.9999999999982
             },
             "size": {
-              "width": 560,
-              "height": 220
+              "width": 810,
+              "height": 250
             },
             "attrs": {
               "label": {
@@ -94,8 +94,8 @@
           },
           {
             "position": {
-              "x": 292.5,
-              "y": 150
+              "x": 82.5,
+              "y": 139.9999999999992
             },
             "size": {
               "width": 130,
@@ -229,8 +229,8 @@
           },
           {
             "position": {
-              "x": 584,
-              "y": 150
+              "x": 454,
+              "y": 129.9999999999992
             },
             "size": {
               "width": 100,
@@ -374,8 +374,8 @@
           },
           {
             "position": {
-              "x": 579,
-              "y": 467.99999999999983
+              "x": 449,
+              "y": 487.9999999999983
             },
             "size": {
               "width": 110,
@@ -516,8 +516,8 @@
           },
           {
             "position": {
-              "x": 604,
-              "y": 250
+              "x": 474,
+              "y": 260
             },
             "size": {
               "width": 60,
@@ -675,8 +675,8 @@
           },
           {
             "position": {
-              "x": 850,
-              "y": 472.99999999999983
+              "x": 910,
+              "y": 492.9999999999983
             },
             "size": {
               "width": 150,
@@ -819,8 +819,8 @@
           },
           {
             "position": {
-              "x": 875,
-              "y": 50
+              "x": 935,
+              "y": 59.999999999999204
             },
             "size": {
               "width": 100,
@@ -1000,8 +1000,8 @@
           },
           {
             "position": {
-              "x": 875,
-              "y": 200
+              "x": 935,
+              "y": 209.9999999999992
             },
             "size": {
               "width": 100,
@@ -1186,58 +1186,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Local pairing /\nLAN control",
-              "description": "App-to-camera setup and control over the local network.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Local pairing /\nLAN control"
-            ],
-            "id": "c8e7e22a-96cc-4663-ab81-cd889329b174",
-            "source": {
-              "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
-              "port": "dd7f178c-82cc-4656-a130-5f0da337fa97"
-            },
-            "target": {
-              "cell": "f6426ae2-4f38-4651-ab2c-a76430e789b1",
-              "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
-            },
-            "vertices": [
-              {
-                "x": 760,
-                "y": 120
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "App control / login",
               "description": "",
               "outOfScope": false,
@@ -1266,70 +1214,6 @@
               "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
             },
             "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Local recording",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Local recording"
-            ],
-            "id": "97e9fe77-3861-4cd4-8725-5e398fc14c79",
-            "source": {
-              "cell": "f6426ae2-4f38-4651-ab2c-a76430e789b1",
-              "port": "41e637ec-001b-490a-955a-f4ceba51d562"
-            },
-            "target": {
-              "cell": "080745cc-6deb-4cc0-924a-40c3642210b0",
-              "port": "67853211-f7d8-4b0c-af14-9c01b2c20ccc"
-            },
-            "vertices": [
-              {
-                "x": 330,
-                "y": 40
-              },
-              {
-                "x": 630,
-                "y": 160
-              },
-              {
-                "x": 634,
-                "y": 160
-              },
-              {
-                "x": 720,
-                "y": 200
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -1504,7 +1388,12 @@
               "cell": "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
               "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 449,
+                "y": 310
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -1619,6 +1508,120 @@
               "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Local pairing / LAN",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "09b7036e-fa58-4a1f-ab5f-2ac951bb2801",
+                  "title": "Pairing interception / tampering via rogue AP",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Setup/pairing traffic could be intercepted or altered through a rogue access point on the local network.",
+                  "mitigation": "Verify pairing uses authenticated, encrypted channels.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 17,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "Local pairing / LAN"
+            ],
+            "id": "6f324005-dd57-479c-9f20-3400d12a3037",
+            "source": {
+              "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
+              "port": "dd7f178c-82cc-4656-a130-5f0da337fa97"
+            },
+            "target": {
+              "cell": "f6426ae2-4f38-4651-ab2c-a76430e789b1",
+              "port": "dd7f178c-82cc-4656-a130-5f0da337fa97"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Local recording",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Local recording"
+            ],
+            "id": "ff108974-e34a-4474-bcac-0c46fc21c692",
+            "source": {
+              "cell": "f6426ae2-4f38-4651-ab2c-a76430e789b1",
+              "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
+            },
+            "target": {
+              "cell": "080745cc-6deb-4cc0-924a-40c3642210b0",
+              "port": "67853211-f7d8-4b0c-af14-9c01b2c20ccc"
+            },
+            "vertices": []
           }
         ],
         "description": "Data flow diagram of the tapo C211 camera, app, cloud and local network"
@@ -1626,6 +1629,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "--",
-    "threatTop": 15
+    "threatTop": 17
   }
 }
