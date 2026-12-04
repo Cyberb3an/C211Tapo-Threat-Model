@@ -21,12 +21,12 @@
         "cells": [
           {
             "position": {
-              "x": 580,
-              "y": 35
+              "x": 540,
+              "y": 20
             },
             "size": {
-              "width": 420,
-              "height": 290
+              "width": 460,
+              "height": 280
             },
             "attrs": {
               "label": {
@@ -35,8 +35,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "458dbd55-b4af-436e-8544-9e59a43cbfe2",
             "zIndex": -1,
+            "id": "458dbd55-b4af-436e-8544-9e59a43cbfe2",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Home network boundary",
@@ -44,7 +44,10 @@
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
-                "82a1e5b7-4b13-465d-a31a-4f0dd67ecac4"
+                "8f7e90ea-ea3d-44c4-b469-8fda5da96f68",
+                "7f63aa93-74fe-4651-aec8-73bbe0467fc9",
+                "49972de3-7bb3-4f4e-9e7e-cdb0c69e3811",
+                "f8364f27-01d4-47cd-a752-63b43571fca9"
               ],
               "containedElements": [
                 "86153fcf-7a01-49b8-8aa4-3305da9dee88",
@@ -56,12 +59,12 @@
           },
           {
             "position": {
-              "x": 580,
-              "y": 352
+              "x": 540,
+              "y": 382.99999999999983
             },
             "size": {
-              "width": 420,
-              "height": 260
+              "width": 460,
+              "height": 230
             },
             "attrs": {
               "label": {
@@ -70,6 +73,7 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
+            "zIndex": -1,
             "id": "4a4d7c2c-657b-4db3-b935-1261adf80bfb",
             "data": {
               "type": "tm.BoundaryBox",
@@ -78,18 +82,19 @@
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
-                "a35baab1-7daf-484a-8f51-cdbf8d8b118d"
+                "7f63aa93-74fe-4651-aec8-73bbe0467fc9",
+                "49972de3-7bb3-4f4e-9e7e-cdb0c69e3811",
+                "f8364f27-01d4-47cd-a752-63b43571fca9"
               ],
               "containedElements": [
                 "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
                 "059233a9-447e-4c59-bf02-422f706664f4"
               ]
-            },
-            "zIndex": -1
+            }
           },
           {
             "position": {
-              "x": 352.5,
+              "x": 292.5,
               "y": 150
             },
             "size": {
@@ -108,6 +113,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 0,
             "ports": {
               "groups": {
                 "top": {
@@ -191,7 +197,6 @@
               ]
             },
             "id": "601f761d-50b5-4469-899f-274b1d6c277a",
-            "zIndex": 0,
             "data": {
               "type": "tm.Actor",
               "name": "User",
@@ -206,7 +211,7 @@
           },
           {
             "position": {
-              "x": 629,
+              "x": 609,
               "y": 140
             },
             "size": {
@@ -225,6 +230,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -308,7 +314,6 @@
               ]
             },
             "id": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
-            "zIndex": 3,
             "data": {
               "type": "tm.Process",
               "name": "Mobile App",
@@ -322,12 +327,15 @@
               "isWebApplication": false,
               "privilegeLevel": "User",
               "threats": []
-            }
+            },
+            "children": [
+              "1a345ca5-b83f-4d0e-b360-a6d198a6acfd"
+            ]
           },
           {
             "position": {
               "x": 624,
-              "y": 453
+              "y": 443
             },
             "size": {
               "width": 110,
@@ -345,6 +353,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 4,
             "ports": {
               "groups": {
                 "top": {
@@ -428,7 +437,6 @@
               ]
             },
             "id": "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
-            "zIndex": 4,
             "data": {
               "type": "tm.Process",
               "name": "Cloud API",
@@ -446,7 +454,7 @@
           },
           {
             "position": {
-              "x": 649,
+              "x": 629,
               "y": 250
             },
             "size": {
@@ -468,6 +476,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 5,
             "ports": {
               "groups": {
                 "top": {
@@ -551,7 +560,6 @@
               ]
             },
             "id": "080745cc-6deb-4cc0-924a-40c3642210b0",
-            "zIndex": 5,
             "data": {
               "type": "tm.Store",
               "name": "MicroSD\ncard",
@@ -570,8 +578,8 @@
           },
           {
             "position": {
-              "x": 815,
-              "y": 458
+              "x": 825,
+              "y": 448
             },
             "size": {
               "width": 150,
@@ -592,6 +600,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 6,
             "ports": {
               "groups": {
                 "top": {
@@ -675,7 +684,6 @@
               ]
             },
             "id": "059233a9-447e-4c59-bf02-422f706664f4",
-            "zIndex": 6,
             "data": {
               "type": "tm.Store",
               "name": "Cloud Storage",
@@ -694,8 +702,8 @@
           },
           {
             "position": {
-              "x": 840,
-              "y": 40
+              "x": 850,
+              "y": 30
             },
             "size": {
               "width": 100,
@@ -713,6 +721,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 7,
             "ports": {
               "groups": {
                 "top": {
@@ -809,13 +818,12 @@
               "isWebApplication": false,
               "privilegeLevel": "Elevated (root)",
               "threats": []
-            },
-            "zIndex": 7
+            }
           },
           {
             "position": {
-              "x": 840,
-              "y": 130
+              "x": 850,
+              "y": 150
             },
             "size": {
               "width": 100,
@@ -833,6 +841,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 8,
             "ports": {
               "groups": {
                 "top": {
@@ -929,55 +938,6 @@
               "isWebApplication": false,
               "privilegeLevel": "Elevated (root)",
               "threats": []
-            },
-            "zIndex": 8
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "App control /\nlogin",
-              "description": "User commands and credentials from the app to the camera and cloud.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "458dbd55-b4af-436e-8544-9e59a43cbfe2"
-              ]
-            },
-            "labels": [
-              "App control /\nlogin"
-            ],
-            "id": "82a1e5b7-4b13-465d-a31a-4f0dd67ecac4",
-            "source": {
-              "cell": "601f761d-50b5-4469-899f-274b1d6c277a",
-              "port": "4f0b43b6-d024-45da-83e7-e3b974cedffb"
-            },
-            "target": {
-              "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
-              "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
             }
           },
           {
@@ -1028,7 +988,108 @@
             "vertices": [
               {
                 "x": 790,
-                "y": 100
+                "y": 120
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "App control / login",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "458dbd55-b4af-436e-8544-9e59a43cbfe2"
+              ]
+            },
+            "labels": [
+              "App control / login"
+            ],
+            "id": "8f7e90ea-ea3d-44c4-b469-8fda5da96f68",
+            "source": {
+              "cell": "601f761d-50b5-4469-899f-274b1d6c277a",
+              "port": "4f0b43b6-d024-45da-83e7-e3b974cedffb"
+            },
+            "target": {
+              "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
+              "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Local recording",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Local recording"
+            ],
+            "id": "97e9fe77-3861-4cd4-8725-5e398fc14c79",
+            "source": {
+              "cell": "f6426ae2-4f38-4651-ab2c-a76430e789b1",
+              "port": "41e637ec-001b-490a-955a-f4ceba51d562"
+            },
+            "target": {
+              "cell": "080745cc-6deb-4cc0-924a-40c3642210b0",
+              "port": "67853211-f7d8-4b0c-af14-9c01b2c20ccc"
+            },
+            "vertices": [
+              {
+                "x": 720,
+                "y": 220
               }
             ]
           },
@@ -1053,7 +1114,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Local video stream",
-              "description": "Live video from the camera's RTSP/ONVIF service to app over the LAN.",
+              "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1068,19 +1129,19 @@
             "labels": [
               "Local video stream"
             ],
-            "id": "6e0d79b7-8e4c-4c4a-8c7b-4b9d225d70b3",
+            "id": "2e029383-e47d-42cf-9608-b9d4d842c2a3",
             "source": {
               "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
               "port": "578d4a57-494c-4d25-b239-e8107f310625"
             },
             "target": {
               "cell": "61ccc4d4-60b2-4e26-9d37-babee7e0366f",
-              "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
+              "port": "dd7f178c-82cc-4656-a130-5f0da337fa97"
             },
             "vertices": [
               {
-                "x": 770,
-                "y": 180
+                "x": 790,
+                "y": 160
               }
             ]
           },
@@ -1104,39 +1165,182 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "///",
+              "name": "Registration / remote relay",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
+                "458dbd55-b4af-436e-8544-9e59a43cbfe2",
                 "4a4d7c2c-657b-4db3-b935-1261adf80bfb"
               ]
             },
             "labels": [
-              "///"
+              "Registration / remote relay"
             ],
-            "id": "a35baab1-7daf-484a-8f51-cdbf8d8b118d",
+            "id": "7f63aa93-74fe-4651-aec8-73bbe0467fc9",
             "source": {
-              "x": 680,
-              "y": 300
+              "cell": "f6426ae2-4f38-4651-ab2c-a76430e789b1",
+              "port": "41e637ec-001b-490a-955a-f4ceba51d562"
             },
             "target": {
               "cell": "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
               "port": "dd7f178c-82cc-4656-a130-5f0da337fa97"
             },
-            "vertices": [
-              {
-                "x": 680,
-                "y": 380
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
               }
-            ]
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Remote stream relay",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "458dbd55-b4af-436e-8544-9e59a43cbfe2",
+                "4a4d7c2c-657b-4db3-b935-1261adf80bfb"
+              ]
+            },
+            "labels": [
+              "Remote stream relay"
+            ],
+            "id": "49972de3-7bb3-4f4e-9e7e-cdb0c69e3811",
+            "source": {
+              "cell": "61ccc4d4-60b2-4e26-9d37-babee7e0366f",
+              "port": "41e637ec-001b-490a-955a-f4ceba51d562"
+            },
+            "target": {
+              "cell": "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
+              "port": "578d4a57-494c-4d25-b239-e8107f310625"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Authentication / remote viewing",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "458dbd55-b4af-436e-8544-9e59a43cbfe2",
+                "4a4d7c2c-657b-4db3-b935-1261adf80bfb"
+              ]
+            },
+            "labels": [
+              "Authentication / remote viewing"
+            ],
+            "id": "f8364f27-01d4-47cd-a752-63b43571fca9",
+            "source": {
+              "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
+              "port": "41e637ec-001b-490a-955a-f4ceba51d562"
+            },
+            "target": {
+              "cell": "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
+              "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Store video / events",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Store video / events"
+            ],
+            "id": "dd4a1b6d-8936-475e-a375-60007901bcf5",
+            "source": {
+              "cell": "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
+              "port": "41e637ec-001b-490a-955a-f4ceba51d562"
+            },
+            "target": {
+              "cell": "059233a9-447e-4c59-bf02-422f706664f4",
+              "port": "b5b1dbbe-8659-4a77-9244-c75f1f0f4851"
+            },
+            "vertices": []
           }
         ],
         "description": "Data flow diagram of the tapo C211 camera, app, cloud and local network"
