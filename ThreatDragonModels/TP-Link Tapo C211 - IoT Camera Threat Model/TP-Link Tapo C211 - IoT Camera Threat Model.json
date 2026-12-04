@@ -106,8 +106,8 @@
                 "text": "User"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -204,9 +204,27 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": true,
-              "threats": []
+              "threats": [
+                {
+                  "id": "5a46eaec-5739-45b0-97a5-bcbf00ef0dd1",
+                  "title": "Tapo account takeover",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Credential reuse, phishing or a weak password could let an attacker control the camera through the legitimate Tapo account.",
+                  "mitigation": "Strong unique password; enable multi-factor authentication on the Tapo account.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 10,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             }
           },
           {
@@ -223,8 +241,8 @@
                 "text": "Mobile App"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -321,12 +339,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "User",
-              "threats": []
+              "threats": [
+                {
+                  "id": "61901bf5-af6a-409d-8f31-056b1712894b",
+                  "title": "Credential or token exposure on device",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Tokens or credentials stored on the phone or sent during pairing could be extracted if not protected.",
+                  "mitigation": "Verify secure storage and TLS during pairing and app-to-cloud communication.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 11,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             },
             "children": [
               "1a345ca5-b83f-4d0e-b360-a6d198a6acfd"
@@ -348,7 +388,7 @@
               "body": {
                 "stroke": "#333333",
                 "strokeWidth": 1.5,
-                "strokeDasharray": null
+                "strokeDasharray": "4 3"
               }
             },
             "visible": true,
@@ -449,7 +489,29 @@
               "handlesGoodsOrServices": false,
               "isWebApplication": true,
               "privilegeLevel": "Cloud service",
-              "threats": []
+              "threats": [
+                {
+                  "id": "0d524294-1928-4d4f-813a-27531c05d282",
+                  "title": "Cloud session or token theft",
+                  "status": "NotApplicable",
+                  "severity": "Medium",
+                  "type": "Spoofing",
+                  "description": "A stolen session token could allow an attacker to access the camera remotely via the cloud.",
+                  "mitigation": "Out of scope for active testing per project scope (TP-Link cloud infrastructure). Modelled for completeness.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 12,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 2,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -466,11 +528,13 @@
                 "text": "MicroSD\ncard"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -567,13 +631,46 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "4f34ef5b-2542-4f1a-b18e-e84858ee0ed8",
+                  "title": "Footage recovered from removed card",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Physically removing the microSD card may give direct access to recorded video if it is not encrypted at rest. Directly relevant to the forensics angle.",
+                  "mitigation": "Test whether recordings are encrypted on the card; enable encryption if supported.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": ""
+                },
+                {
+                  "id": "0205932b-892f-4809-9eae-9f9570841572",
+                  "title": "Deletion or alteration of recordings",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "An attacker with physical access could delete or modify stored footage.",
+                  "mitigation": "Off-device backup; tamper-evidence on stored recordings.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 9,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
             }
           },
           {
@@ -591,11 +688,11 @@
               },
               "topLine": {
                 "strokeWidth": 1.5,
-                "strokeDasharray": null
+                "strokeDasharray": "4 3"
               },
               "bottomLine": {
                 "strokeWidth": 1.5,
-                "strokeDasharray": null
+                "strokeDasharray": "4 3"
               }
             },
             "visible": true,
@@ -697,7 +794,27 @@
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "f710d45c-5b4d-4d38-883b-faca98eac411",
+                  "title": "Breach of cloud-stored video",
+                  "status": "NotApplicable",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Video and events held in TP-Link cloud storage could be exposed in a cloud-side breach.",
+                  "mitigation": "Out of scope for active testing per project scope. Modelled for completeness.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 13,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
             }
           },
           {
@@ -714,8 +831,8 @@
                 "text": "Camera\nfirmware"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -812,12 +929,73 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "Elevated (root)",
-              "threats": []
+              "threats": [
+                {
+                  "id": "b06fe917-6009-4b8c-9db3-bec176152307",
+                  "title": "Unsigned or malicious firmware",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "If firmware images are not signature-verified, a crafted image could be flashed to the device. Relevant given the shared C200/C210/C211 hardware and firmware lineage.",
+                  "mitigation": "Verify signed firmware / secure boot during testing; confirm update integrity checks.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": ""
+                },
+                {
+                  "id": "db95ddd6-fce8-4a71-b351-f6884d1b6190",
+                  "title": "Secret extraction via hardware interfaces",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Teardown access to UART, test pads or the flash chip could expose keys, credentials or firmware.",
+                  "mitigation": "Identify exposed debug interfaces; note whether serial/debug access is left enabled.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 5,
+                  "score": ""
+                },
+                {
+                  "id": "1051c2f6-b8f8-4474-bc1f-f6ba8b3c2835",
+                  "title": "Rogue device impersonation",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Spoofing",
+                  "description": "A malicious device could impersonate the camera to the app or cloud during registration.",
+                  "mitigation": "Mutual authentication and certificate pinning between device and cloud.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": ""
+                },
+                {
+                  "id": "6e432a70-5a00-4441-9182-5efd20e83ffd",
+                  "title": "Insufficient logging",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "The device may not log access or configuration changes, so malicious actions cannot be attributed to an actor",
+                  "mitigation": "Check for available device/cloud logs; enable logging where possible.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 1,
+                "repudiation": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -834,8 +1012,8 @@
                 "text": "RTSP /\nONVIF"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -932,12 +1110,60 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "Elevated (root)",
-              "threats": []
+              "threats": [
+                {
+                  "id": "712de607-8262-4a4d-938d-b1c47a09f605",
+                  "title": "ONVIF SOAP parser remote code execution",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "Buffer overflow in the ONVIF SOAP XML parser could allow an unauthenticated attacker on the local network to execute code on the camera. Documented as CVE-2025-8065 on the Tapo C200 V3; to be verified against this C200 V5 unit's firmware.",
+                  "mitigation": "Update to fixed TP-Link firmware; disable ONVIF if not required; restrict local network access to the camera.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": ""
+                },
+                {
+                  "id": "5a93a995-d172-423c-8668-7dec48c4cec4",
+                  "title": "Unauthenticated connectAP Wi-Fi reconfiguration",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "The HTTPS connectAP interface is exposed without authentication, letting a local-network attacker change the camera's Wi-Fi settings and force it offline. Documented as CVE-2025-14300, which lists the C200 V5 hardware platform.",
+                  "mitigation": "Update to fixed firmware; segment the camera onto an isolated network.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": ""
+                },
+                {
+                  "id": "65be961e-1b10-451c-8219-6be5366a169d",
+                  "title": "Unauthorized RTSP stream access",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Weak or default RTSP credentials could allow a local-network attacker to view the live video feed",
+                  "mitigation": "Set strong unique stream credentials; confirm authentication is enforced on the RTSP endpoint.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 1
+              }
             }
           },
           {
@@ -1089,7 +1315,7 @@
             "vertices": [
               {
                 "x": 720,
-                "y": 220
+                "y": 200
               }
             ]
           },
@@ -1097,59 +1323,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Local video stream",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Local video stream"
-            ],
-            "id": "2e029383-e47d-42cf-9608-b9d4d842c2a3",
-            "source": {
-              "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
-              "port": "578d4a57-494c-4d25-b239-e8107f310625"
-            },
-            "target": {
-              "cell": "61ccc4d4-60b2-4e26-9d37-babee7e0366f",
-              "port": "dd7f178c-82cc-4656-a130-5f0da337fa97"
-            },
-            "vertices": [
-              {
-                "x": 760,
-                "y": 160
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1170,16 +1345,35 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "01a341b5-5ad1-4a21-a3a0-29e78ea4d9a5",
+                  "title": "Weak TLS certificate validation",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "If certificate validation is weak, cloud-bound traffic could be man-in-the-middled despite TLS. Active testing of the cloud side is out of scope; validation behaviour can be observed locally.",
+                  "mitigation": "Confirm strict certificate validation / pinning on device-to-cloud traffic.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 15,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "458dbd55-b4af-436e-8544-9e59a43cbfe2",
                 "4a4d7c2c-657b-4db3-b935-1261adf80bfb"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Registration / remote relay"
@@ -1193,7 +1387,22 @@
               "cell": "448ec1e0-d28d-4d2b-94c4-c7aa1f0c0a3c",
               "port": "dd7f178c-82cc-4656-a130-5f0da337fa97"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 770,
+                "y": 300
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -1341,6 +1550,73 @@
               "port": "b5b1dbbe-8659-4a77-9244-c75f1f0f4851"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Local video stream",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "74c1caa7-3bb2-4451-aa5f-8628821cc9d7",
+                  "title": "Cleartext LAN stream interception",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "If the local video stream is not encrypted, a local-network attacker could sniff or MITM it. To be confirmed during testing.",
+                  "mitigation": "Confirm encryption of the local stream; enable if available.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 14,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "Local video stream"
+            ],
+            "id": "4b51a44a-12b3-4e2d-be2c-e0907d35af4a",
+            "source": {
+              "cell": "86153fcf-7a01-49b8-8aa4-3305da9dee88",
+              "port": "578d4a57-494c-4d25-b239-e8107f310625"
+            },
+            "target": {
+              "cell": "61ccc4d4-60b2-4e26-9d37-babee7e0366f",
+              "port": "4985abcd-7239-4b63-a2ef-cd72a1fc8ec8"
+            },
+            "vertices": []
           }
         ],
         "description": "Data flow diagram of the tapo C211 camera, app, cloud and local network"
@@ -1348,6 +1624,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "--",
-    "threatTop": 0
+    "threatTop": 15
   }
 }
