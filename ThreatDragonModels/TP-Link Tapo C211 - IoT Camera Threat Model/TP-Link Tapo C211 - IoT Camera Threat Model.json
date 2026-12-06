@@ -21,12 +21,12 @@
         "cells": [
           {
             "position": {
-              "x": 400,
-              "y": 29.99999999999929
+              "x": 359.9999999999998,
+              "y": 40.000000000000966
             },
             "size": {
-              "width": 660,
-              "height": 310
+              "width": 640,
+              "height": 290
             },
             "attrs": {
               "label": {
@@ -59,16 +59,16 @@
           },
           {
             "position": {
-              "x": 400,
-              "y": 417.9999999999982
+              "x": 375,
+              "y": 432.9999999999983
             },
             "size": {
-              "width": 670,
-              "height": 220
+              "width": 590,
+              "height": 190
             },
             "attrs": {
               "label": {
-                "text": "TP-Link cloud boundary (OUT OF SCOPE)"
+                "text": "                                                         TP-Link cloud boundary (OUT OF SCOPE)"
               }
             },
             "visible": true,
@@ -77,7 +77,7 @@
             "id": "4a4d7c2c-657b-4db3-b935-1261adf80bfb",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "TP-Link cloud boundary (OUT OF SCOPE)",
+              "name": "                                                         TP-Link cloud boundary (OUT OF SCOPE)",
               "description": "TP-Link’s hosted services (Tapo Care and account/API infrastructure). Shown for completeness but must NOT be attacked.",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -94,11 +94,11 @@
           },
           {
             "position": {
-              "x": 152.5,
+              "x": 182.5,
               "y": 139.9999999999992
             },
             "size": {
-              "width": 130,
+              "width": 80,
               "height": 60
             },
             "attrs": {
@@ -370,18 +370,11 @@
             },
             "children": [
               "1a345ca5-b83f-4d0e-b360-a6d198a6acfd"
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "position": {
-              "x": 449,
+              "x": 394,
               "y": 487.9999999999983
             },
             "size": {
@@ -682,7 +675,7 @@
           },
           {
             "position": {
-              "x": 910,
+              "x": 780,
               "y": 492.9999999999983
             },
             "size": {
@@ -826,8 +819,8 @@
           },
           {
             "position": {
-              "x": 935,
-              "y": 59.999999999999204
+              "x": 865,
+              "y": 80
             },
             "size": {
               "width": 100,
@@ -1007,8 +1000,8 @@
           },
           {
             "position": {
-              "x": 935,
-              "y": 209.9999999999992
+              "x": 865,
+              "y": 220
             },
             "size": {
               "width": 100,
@@ -1397,7 +1390,7 @@
             },
             "vertices": [
               {
-                "x": 449,
+                "x": 429,
                 "y": 310
               }
             ]
