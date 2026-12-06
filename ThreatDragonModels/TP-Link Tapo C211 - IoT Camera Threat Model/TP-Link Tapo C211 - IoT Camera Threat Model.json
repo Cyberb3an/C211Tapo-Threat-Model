@@ -22,10 +22,10 @@
           {
             "position": {
               "x": 350,
-              "y": 24.999999999999204
+              "y": 30
             },
             "size": {
-              "width": 810,
+              "width": 750,
               "height": 310
             },
             "attrs": {
@@ -60,10 +60,10 @@
           {
             "position": {
               "x": 350,
-              "y": 422.9999999999982
+              "y": 420
             },
             "size": {
-              "width": 810,
+              "width": 750,
               "height": 250
             },
             "attrs": {
@@ -370,7 +370,14 @@
             },
             "children": [
               "1a345ca5-b83f-4d0e-b360-a6d198a6acfd"
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
+            }
           },
           {
             "position": {
